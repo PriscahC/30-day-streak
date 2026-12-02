@@ -17,7 +17,20 @@ Money figures are tracked privately. This repo only shows activity.
 
 ## Progress
 <!-- PROGRESS:START -->
-_No check-ins yet._
+**Days logged:** 1 / 30 · **Current check-in streak:** 1 🔥
+
+| Track | Month total | Month target |
+|---|---|---|
+| Prospects contacted | 1 | 250 |
+| Meetings booked / held | 0 / 1 | 30 held |
+| Britam applications | 0 | 4 |
+| AI leads / calls / sales | 0 / 0 / 0 | 60 leads |
+| TikTok days | 0 | 30 |
+| Duolingo days | 0 | 30 |
+
+| Day | Date | Contacts | Meetings | Apps | AI leads | TikTok | Duolingo | Score |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 2026-12-02 | 1 | 1 | 0 | 0 | ❌ | ❌ | 1/5 |
 <!-- PROGRESS:END -->
 
 ## How it works
