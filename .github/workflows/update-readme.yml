@@ -1,0 +1,23 @@
+# Rebuilds the README progress table whenever the scorecard changes (e.g. a check-in from the web app).
+name: update-readme
+on:
+  push:
+    branches: [main]
+    paths: [data/scorecard.csv]
+
+permissions:
+  contents: write
+
+jobs:
+  readme:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash scripts/update_readme.sh
+      - name: Commit if changed
+        run: |
+          git diff --quiet && exit 0
+          git config user.name "streak-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Update README progress"
+          git push

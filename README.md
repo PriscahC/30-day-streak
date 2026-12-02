@@ -21,4 +21,4 @@ _No check-ins yet._
 <!-- PROGRESS:END -->
 
 ## How it works
-Every evening I run `scripts/checkin.sh`. It asks about my day, writes `logs/<date>.md`, updates the scorecard and this README, then commits and pushes. If I skip a day, a GitHub Action marks it **MISSED** at 04:30 EAT. No faking the streak.
+Every evening I check in from the web app in `web/` (hosted on Netlify), or from the terminal with `scripts/checkin.sh`. It asks about my day, writes `logs/<date>.md`, updates the scorecard and this README, then commits and pushes. If I skip a day, a GitHub Action marks it **MISSED** at 04:30 EAT. No faking the streak.

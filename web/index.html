@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>30-Day Streak</title>
+  <meta name="theme-color" content="#257de0">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div>
+      <div class="eyebrow" id="hdr-date"></div>
+      <h1 id="hdr-title">30-Day Streak</h1>
+    </div>
+    <div class="streak" id="hdr-streak" title="Check-in streak"></div>
+  </header>
+
+  <main id="view" aria-live="polite"></main>
+
+  <nav class="tabs" aria-label="Sections">
+    <a href="#today" data-tab="today"><span aria-hidden="true">🏠</span>Today</a>
+    <a href="#checkin" data-tab="checkin"><span aria-hidden="true">✍️</span>Check-in</a>
+    <a href="#history" data-tab="history"><span aria-hidden="true">📅</span>History</a>
+    <a href="#settings" data-tab="settings"><span aria-hidden="true">⚙️</span>Settings</a>
+  </nav>
+
+  <div id="toast" class="toast" role="status" hidden></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
