@@ -17,19 +17,20 @@ Money figures are tracked privately. This repo only shows activity.
 
 ## Progress
 <!-- PROGRESS:START -->
-**Days logged:** 6 / 30 · **Current check-in streak:** 0 🔥
+**Days logged:** 7 / 30 · **Current check-in streak:** 1 🔥
 
 | Track | Month total | Month target |
 |---|---|---|
-| Prospects contacted | 5 | 250 |
-| Meetings booked / held | 0 / 1 | 30 held |
+| Prospects contacted | 6 | 250 |
+| Meetings booked / held | 1 / 2 | 30 held |
 | Britam applications | 0 | 4 |
 | AI leads / calls / sales | 0 / 0 / 0 | 60 leads |
 | TikTok days | 3 | 30 |
-| Duolingo days | 5 | 30 |
+| Duolingo days | 6 | 30 |
 
 | Day | Date | Contacts | Meetings | Apps | AI leads | TikTok | Duolingo | Score |
 |---|---|---|---|---|---|---|---|---|
+| 8 | 2026-12-09 | 1 | 1 | 0 | 0 | ❌ | ✅ | 2/5 |
 | 7 | 2026-12-08 | 0 | 0 | 0 | 0 | ❌ | ❌ | missed |
 | 6 | 2026-12-07 | 2 | 0 | 0 | 0 | ❌ | ✅ | 1/5 |
 | 5 | 2026-12-06 | 1 | 0 | 0 | 0 | ❌ | ✅ | 1/5 |
