@@ -30,6 +30,7 @@ Money figures are tracked privately. This repo only shows activity.
 
 | Day | Date | Contacts | Meetings | Apps | AI leads | TikTok | Duolingo | Score |
 |---|---|---|---|---|---|---|---|---|
+| 20 | 2026-12-21 | 0 | 0 | 0 | 0 | ❌ | ❌ | missed |
 | 19 | 2026-12-20 | 0 | 0 | 0 | 0 | ❌ | ❌ | missed |
 | 18 | 2026-12-19 | 0 | 0 | 0 | 0 | ❌ | ❌ | missed |
 | 17 | 2026-12-18 | 0 | 0 | 0 | 0 | ❌ | ❌ | missed |
